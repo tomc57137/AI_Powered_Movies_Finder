@@ -1,0 +1,29 @@
+# Environment
+.env
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Runtime generated files
+browser_mcp_runtime.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node (if any)
+node_modules/
+package-lock.json
+
+# Python
+uv.lock
+.python-version
+*.egg-info/
+dist/
+build/
