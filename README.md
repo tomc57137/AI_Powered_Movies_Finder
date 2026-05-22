@@ -1,5 +1,8 @@
 # AI Powered Movies Finder 🤖🎬
 
+[![Status](https://img.shields.io/badge/status-active-success.svg)]()
+[![Python 3.12+](https://img.shields.io/badge/python-3.12+-blue.svg)]()
+
 An intelligent movie recommendation system powered by LangChain, OpenAI GPT, Streamlit, and FastAPI. This AI assistant helps users discover movies through natural language conversations and provides personalized recommendations based on preferences, available both via an interactive web UI and a RESTful API.
 
 ## Features ✨
